@@ -48,7 +48,7 @@ export function DashboardPage({
     <>
       <TopBar
         title="AlgOS System Monitor"
-        command="htop --subsystems all --algos 18"
+        command="htop --subsystems all --algos 19"
         onOpenMobileMenu={onOpenMobileMenu}
       />
 
@@ -56,7 +56,7 @@ export function DashboardPage({
         <MetricStrip
           items={[
             { label: 'Active Subsystems', value: '5 Modules', tone: 'accent' },
-            { label: 'Mandatory Algorithms', value: '18 / 18 Ready', tone: 'emerald', barPercent: 100 },
+            { label: 'Mandatory Algorithms', value: '19 / 19 Ready', tone: 'emerald', barPercent: 100 },
             {
               label: 'Sample CPU Util (SRTF)',
               value: `${previews.cpu.cpuUtilization.toFixed(0)}%`,
